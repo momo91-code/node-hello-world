@@ -1,0 +1,10 @@
+{
+  "name": "boolean-node-hello-world",
+  "version": "1.0.0",
+  "license": "ISC",
+  "author": "Monica Poli",
+  "scripts": {
+    "start": "node index.js",
+    "watch": "node --watch index.js"
+  }
+}
